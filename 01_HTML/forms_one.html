@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form One</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Forms in HTML .</h1>
+    <form action="" method="GET" accept-charset="UTF-16" autocomplete="off" enctype="text/plain">
+        <label for="fname">First Name </label><br />
+        <input type="text" placeholder="First Name" name="" id="fname" value="Subhasis" disabled readonly />
+        <!-- value -> default value , 
+          disabled -> user cUser cannot edit. , readonly ->User cannot modify value -->
+        <br /><br />
+
+        <label for="lname">Last Name </label>
+        <br />
+        <input type="text" placeholder="Last Name" name="" id="lname" maxlength="50" />
+        <!--maxlength -> Limits characters.  -->
+
+        <br /><br />
+
+        <label for="email">Email</label><br />
+        <input type="email" placeholder="example@gmail.com" name="" id="email" />
+
+        <br /><br />
+
+        <label for="password">Password</label><br />
+        <input type="password" minlength="8" />
+
+        <br /><br />
+        <label for="number">Number</label><br />
+        <input type="number" />
+
+        <br /><br />
+        <input type="date" />
+        <br /><br />
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JS
+        <input type="checkbox"> Java 
+        
+        <br /><br />
+
+        <input type="radio" name="gender" /> Male
+        <input type="radio" name="gender" /> Female 
+        <input type="radio" name="gender" /> Prefer not to say  
+        <br /><br />
+
+        <br /><br />
+
+        <input type="file" name="" id="" multiple />
+        <br /><br />
+
+        <textarea rows="5" cols="30" placeholder="Feedback"></textarea>
+        <br /><br />
+        <label for="select">What language do you prefer </label>
+        <select name="" id="select">
+            <option value="">HTML</option>
+            <option value="">CSS</option>
+            <option value="">JS</option>
+        </select>
+        <br /><br />
+
+        <input type="hidden" value="123">
+        <!-- Invisible data. -->
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
