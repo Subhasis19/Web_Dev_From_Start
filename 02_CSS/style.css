@@ -1,0 +1,38 @@
+body{
+    background-color: black;
+    color: aliceblue;
+}
+
+h1{
+    background-color: skyblue;
+    color: tomato;
+}
+
+p{
+    background-color: grey;
+    color: blue;
+    font-family: 'Courier New', Courier, monospace
+    , sans-serif;
+}
+
+/* to target a id Ypu use # */
+#p1{
+    background-color: rebeccapurple;
+    color: red
+    
+}
+
+#heading {
+    background-color: yellow;
+}
+
+
+/*  To target a class You use .*/
+
+.odd{
+    background-color: red;
+}
+
+.even{
+    background-color: green;
+}
